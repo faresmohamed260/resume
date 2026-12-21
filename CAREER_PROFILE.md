@@ -70,6 +70,8 @@ Production domain: https://renderlab.faresuniform.uk
 - Production qualification uses exact-head CI, real browser journeys, fixture cleanup/non-interference, release manifests, explicit custom-domain cutover and rollback anchors.
 - MiniMax H3 video PR #313 is closed and unmerged; its proposed video implementation is not deployed or a current production capability.
 
+- Built a self-hosted Windows counterpart using local FIBO inference through ComfyUI. The guided installer pins dependencies, verifies downloads, and supports resume and repair. The clean-PC GPU installer test is pending; the Windows package has not been publicly released.
+
 **Maintenance rule:** inspect RenderLab AGENTS.md, PROJECT.md, architecture/UI docs and recent PRs before using implementation, deployment or validation claims.
 
 ### Fares Uniform — Experimental ERP and Public Website
@@ -138,7 +140,7 @@ For current implementation details or metrics, verify against the relevant proje
 ## Resume implications
 
 - Public resume variants should say **ranked first / top of class** but omit the numerical CGPA.
-- All current role-specific variants should include SAGA, RenderLab and Fares Uniform with emphasis appropriate to the target role.
+- Select projects by role. The general AI Engineer résumé leads with RenderLab and SAGA; Fares Uniform and DUM-E remain available for relevant variants.
 - Present RenderLab as a production-domain closed beta; present SAGA v2 as an advanced but incomplete rebuild; present Fares Uniform as an experimental family-business system with separate ERP and public-site tracks.
 - Do not promote draft, blocked, experimental or unmerged capabilities to shipped production work.
 - Inspect the target role and the authoritative repositories before every serious application.
