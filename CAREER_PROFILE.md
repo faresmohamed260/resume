@@ -48,6 +48,11 @@ Aug 2025–Dec 2025 — Alexandria, Egypt
 
 ## Projects
 
+### Voice Agent and Persistent Memory Experiments
+- Prototyped a conversational voice agent with LiveKit.
+- In a separate integration experiment, verified that Hindsight could store a synthetic fact, retrieve it, and use it in an answer through an LLM API. Verified schema-validated JSON output.
+- Designed a broader separation between voice, orchestration, and shared memory. This was design work; the independent prototypes do not establish a shipped integrated agent.
+
 ### SAGA — Agentic Narrative Intelligence Platform
 Authoritative repository: https://github.com/faresmohamed260/saga
 
