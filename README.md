@@ -11,14 +11,17 @@ Public resume repository and persistent source of truth for career materials use
 
 For project-specific claims, the authoritative project repository should be inspected before using recent implementation details or metrics.
 
-## Featured Resume
+## Main Resume
 
-- [Agentic AI Systems / AI Engineer Resume](Fares_Mohamed_Agentic_AI_Systems_Resume.pdf)
+- [AI Engineer Resume](Fares_Mohamed_AI_Engineer_Resume.pdf)
 
-## Resume Files
+## Previous Versions
+
+These are kept for reference. Use the main résumé for applications.
+
+- [Agentic AI Systems Resume](Fares_Mohamed_AI_Engineer_Resume.pdf)
 
 - [Graduate AI / Data Science CV](Fares_Mohamed_Graduate_AI_CV.pdf)
-- [AI Engineer Resume](Fares_Mohamed_AI_Engineer_Resume.pdf)
 - [ML Engineer Resume](Fares_Mohamed_ML_Engineer_Resume.pdf)
 - [Robotics and Embedded AI Resume](Fares_Mohamed_Robotics_Embedded_AI_Resume.pdf)
 - [AI Subject Matter Expert and Technical Instructor Resume](Fares_Mohamed_AI_SME_Technical_Instructor_Resume.pdf)
@@ -26,7 +29,7 @@ For project-specific claims, the authoritative project repository should be insp
 ## Sources
 
 - [Graduate AI / Data Science CV LaTeX Source](latex/Fares_Mohamed_Graduate_AI_CV.tex)
-- [Agentic AI Systems LaTeX Source](latex/Fares_Mohamed_Agentic_AI_Systems_Resume.tex)
+- [Agentic AI Systems LaTeX Source](latex/Fares_Mohamed_AI_Engineer_Resume.tex)
 - [AI Engineer LaTeX Source](latex/Fares_Mohamed_AI_Engineer_Resume.tex)
 - [ML Engineer LaTeX Source](latex/Fares_Mohamed_ML_Engineer_Resume.tex)
 - [Robotics and Embedded AI LaTeX Source](latex/Fares_Mohamed_Robotics_Embedded_AI_Resume.tex)
@@ -41,6 +44,6 @@ For project-specific claims, the authoritative project repository should be insp
 
 ## Maintenance model
 
-`CAREER_PROFILE.md` is kept current as verified, professionally meaningful work develops. Role-specific resumes are then maintained from that factual record. Application state belongs in `APPLICATIONS.md`; durable LinkedIn strategy belongs in `LINKEDIN.md`; live LinkedIn scheduling and analytics remain in Metricool when connected.
+`CAREER_PROFILE.md` is kept current as verified, professionally meaningful work develops. The main AI Engineer résumé is maintained from that factual record; older versions are kept for reference. Application state belongs in `APPLICATIONS.md`; durable LinkedIn strategy belongs in `LINKEDIN.md`; live LinkedIn scheduling and analytics remain in Metricool when connected.
 
-Every published resume version is intended to remain concise, one-page, and application-ready. The role-specific sources are compiled and page-count validated through GitHub-hosted CI; PDFs are generated outputs, while CAREER_PROFILE.md and the LaTeX files remain authoritative.
+The main résumé is intended to remain concise, one page, and application-ready. The role-specific sources are compiled and page-count validated through GitHub-hosted CI; PDFs are generated outputs, while CAREER_PROFILE.md and the LaTeX files remain authoritative.
